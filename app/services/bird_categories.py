@@ -87,10 +87,11 @@ TIER1_KEYWORDS = {
         'whip-poor-will', 'chuck-will', 'poorwill',
         'pauraque', 'swiftlet', 'needletail',
         'woodstar', 'starthroat', 'violetear', 'mountain-gem', 'mango',
+        'sheartail', 'potoo',
     ],
     'tree-specialists': [
         'woodpecker', 'sapsucker', 'flicker', 'kingfisher', 'nuthatch', 'creeper',
-        'wryneck', 'trogon', 'quetzal',
+        'wryneck', 'trogon', 'quetzal', 'motmot',
     ],
     'perching-birds': [
         'sparrow', 'finch', 'warbler', 'thrush', 'robin', 'blackbird', 'oriole',
@@ -117,6 +118,7 @@ TIER1_KEYWORDS = {
         'waxbill', 'munia', 'mannikin', 'silverbill', 'firefinch', 'cordonbleu',
         'avadavat', 'firetail', 'pytilia', 'twinspot', 'weaver', 'bishop', 'fody',
         'quelea', 'widowbird', 'whydah', 'indigobird',
+        'saltator', 'peppershrike',
     ],
 }
 

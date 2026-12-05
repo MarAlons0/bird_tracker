@@ -5,6 +5,16 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.7.10] – 2026-12-05
+
+### Fixed
+- **Five Latin American bird kinds no longer fall to "Other"**: added `potoo`
+  and `sheartail` (Aerial Specialists), `motmot` (Tree Specialists), and
+  `saltator` and `peppershrike` (Perching Birds). Found when Looking4Nature
+  started labelling its bird photos with these groups (Looking4Nature v0.15.0
+  copies this file's keywords). `--taxonomy` audit unchanged: 35 in "Other",
+  1 deliberate wrong-group (Hawaii Creeper).
+
 ## [1.7.9] – 2026-11-11
 
 ### Fixed
